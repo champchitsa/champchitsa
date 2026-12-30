@@ -4,7 +4,9 @@
 
 I’m **Champ**, founder and CEO of [Synventra](https://synventra.com/), a research and engineering company in Nakhon Ratchasima, Thailand.
 
-I study [Computer Engineering and Digital Technology](https://sustainability.chula.ac.th/report/3410/) at Chulalongkorn University. My work spans computer vision, Thai-language AI and field robotics.
+I study [Computer Engineering and Digital Technology](https://sustainability.chula.ac.th/report/3410/) at Chulalongkorn University (Intania 110, CEDT 04). My work spans computer vision, Thai-language AI and field robotics.
+
+**Try my work** · [งบแกะ — Thai budgets](https://ngob-gae.vercel.app/) · [TaLaem — scam checks](https://team03.aiforthai.in.th/) · [RoadSAFE — demo](https://roadsafe.synventra.com/)
 
 ## Selected work
 
