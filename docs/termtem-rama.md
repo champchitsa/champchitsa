@@ -1,25 +1,41 @@
-[← GitHub profile](https://github.com/champchitsa) · [โปรไฟล์ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md) · [Portfolio](https://champchitsa.com/)
+[GitHub Profile](https://github.com/champchitsa) · [โปรไฟล์ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md) · [Personal Website](https://champchitsa.com/)
 
 # TERMTEM @RAMA · เติมเต็ม
 
-**Campus water refills** · Developer · 2025–2026
+**Campus water refill program** · Developer · 2025–2026
 
-I helped build a rewards programme at Ramathibodi’s Chakri Naruebodindra Medical Institute. The idea was to give students and staff a reason to bring the same bottle back tomorrow.
+### Project Objective
 
-At a water station, a participant scans a QR code, refills a bottle and earns points. The app keeps a history of refills and shows which rewards the participant can redeem. A refill is something we can count directly. Estimating how many disposable bottles people would have bought takes a separate study.
+I co-developed a rewards program at Ramathibodi’s Chakri Naruebodindra Medical Institute to encourage students and staff to carry reusable water bottles and reduce their use of single-use plastic.
 
-The Ton Kla Ramathibodi Project at the Faculty of Medicine Ramathibodi Hospital, Mahidol University, funded the work.
+### System Design
 
-[TERMTEM @PHUKET](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket) is a separate project on food waste in hotel kitchens.
+Participants scan a QR code at a water station, refill their bottles and earn points. The application records refill history and displays the rewards available for redemption.
+
+The system measures refill activity directly. Estimating the number of disposable bottles avoided would require additional data on participants’ purchasing habits.
+
+### Project Support
+
+The Ton Kla Ramathibodi Project at the Faculty of Medicine Ramathibodi Hospital, Mahidol University, funded this work.
+
+[Related project · TERMTEM @PHUKET, hotel food waste management](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket)
 
 ## ภาษาไทย
 
-**ระบบสะสมแต้มจากการเติมน้ำดื่ม** · ผู้ร่วมพัฒนา · พ.ศ. 2568–2569
+**โครงการส่งเสริมการเติมน้ำดื่มเพื่อลดขยะพลาสติก** · ผู้ร่วมพัฒนาระบบ · พ.ศ. 2568–2569
 
-ผมร่วมพัฒนาระบบที่ชวนให้นักศึกษาและบุคลากรของสถาบันการแพทย์จักรีนฤบดินทร์พกขวดน้ำใบเดิมมาใช้ซ้ำ โดยสแกนคิวอาร์โค้ดที่จุดบริการ เติมน้ำ แล้วรับแต้ม ผู้ใช้ดูประวัติการเติมน้ำและรางวัลที่แลกได้ในแอป
+### วัตถุประสงค์
 
-สิ่งที่ระบบนับได้โดยตรงคือจำนวนครั้งที่เติมน้ำ ส่วนการประเมินว่าลดขวดพลาสติกได้กี่ใบ ต้องศึกษาเพิ่มว่าหากไม่มีโครงการ ผู้ใช้จะซื้อน้ำขวดกี่ครั้ง
+ผมร่วมพัฒนาระบบสะสมแต้มที่สถาบันการแพทย์จักรีนฤบดินทร์ เพื่อส่งเสริมให้นักศึกษาและบุคลากรพกขวดน้ำมาเติมซ้ำและลดการใช้ขวดพลาสติกแบบใช้ครั้งเดียวทิ้ง
 
-โครงการได้รับทุนจากโครงการต้นกล้ารามาธิบดี คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล
+### การทำงานของระบบ
 
-ส่วน [TERMTEM @PHUKET](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket) เป็นอีกโครงการหนึ่งที่ศึกษาเรื่องอาหารเหลือทิ้งในครัวโรงแรม
+ผู้เข้าร่วมสแกนคิวอาร์โค้ดที่จุดบริการ เติมน้ำดื่ม และรับคะแนนสะสม แอปพลิเคชันแสดงประวัติการเติมน้ำและรายการรางวัลที่สามารถแลกได้
+
+ระบบวัดจำนวนครั้งที่เติมน้ำได้โดยตรง การประเมินจำนวนขวดพลาสติกที่ลดลงจำเป็นต้องใช้ข้อมูลพฤติกรรมการซื้อน้ำดื่มของผู้เข้าร่วมประกอบด้วย
+
+### การสนับสนุนโครงการ
+
+โครงการนี้ได้รับทุนจากโครงการต้นกล้ารามาธิบดี คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล
+
+[โครงการที่เกี่ยวข้อง · TERMTEM @PHUKET การจัดการอาหารเหลือทิ้งในโรงแรม](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket)

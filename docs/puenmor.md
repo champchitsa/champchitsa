@@ -1,25 +1,41 @@
-[← GitHub profile](https://github.com/champchitsa) · [โปรไฟล์ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md) · [Portfolio](https://champchitsa.com/)
+[GitHub Profile](https://github.com/champchitsa) · [โปรไฟล์ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md) · [Personal Website](https://champchitsa.com/)
 
 # PuenMor · เพื่อนหมอ
 
-**Parkinson’s screening research** · Principal researcher and sole developer · 2025–2026
+**Biomedical signal processing** · Principal researcher and sole developer · 2025–2026
 
-Can patterns in a person’s brain activity and speech help researchers study Parkinson’s disease? I built a prototype to explore that question using electroencephalography (EEG) and voice recordings.
+### Research Objective
 
-For the EEG experiments, I had to account for multiple recordings from the same person. If some appear in training and others in testing, a model might recognise the person. I grouped the EEG recordings by participant so that each test evaluated the model on people it had never seen during training.
+I developed PuenMor to investigate whether patterns in electroencephalography (EEG) and voice recordings could inform screening for Parkinson’s disease.
 
-This was a research project. The prototype has no clinical validation for diagnosing or ruling out Parkinson’s disease.
+### Evaluation
 
-Thailand’s National Science and Technology Development Agency supported my work through the 28th Junior Science Talent Project (JSTP). [JSTP selection list · entry 17 (PDF, Thai)](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1)
+A single participant could contribute multiple EEG recordings. I grouped recordings by participant so that no individual appeared in both the training and test sets within the same evaluation. This allowed me to assess how well the model generalized to new participants.
+
+PuenMor is a research prototype. It has not undergone clinical validation for diagnosing or ruling out Parkinson’s disease.
+
+### Research Support
+
+Thailand’s National Science and Technology Development Agency (NSTDA) supported this work through the 28th Junior Science Talent Project (JSTP).
+
+[Official JSTP selection list, entry 17 (PDF in Thai)](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1)
 
 ## ภาษาไทย
 
-**ต้นแบบวิจัยเพื่อศึกษาการคัดกรองโรคพาร์กินสัน** · ผู้วิจัยหลักและผู้พัฒนาระบบ · พ.ศ. 2568–2569
+**การประมวลผลสัญญาณชีวการแพทย์** · ผู้วิจัยหลักและผู้พัฒนาระบบเพียงคนเดียว · พ.ศ. 2568–2569
 
-ผมใช้ข้อมูลคลื่นไฟฟ้าสมอง (EEG) และเสียงพูดเพื่อศึกษาว่าแบบจำลองจะเรียนรู้รูปแบบที่เกี่ยวข้องกับโรคพาร์กินสันได้หรือไม่
+### วัตถุประสงค์
 
-ในการทดลองกับคลื่นไฟฟ้าสมอง คนหนึ่งคนอาจมีข้อมูลหลายชุด หากนำข้อมูลของคนเดียวกันไปไว้ทั้งในชุดฝึกและชุดทดสอบ แบบจำลองอาจจำลักษณะเฉพาะของคนนั้นได้ ผมจึงแบ่งข้อมูลตามรายบุคคล เพื่อทดสอบกับคนที่แบบจำลองไม่เคยเห็นข้อมูลมาก่อน
+ผมพัฒนาต้นแบบเพื่อนหมอเพื่อศึกษาความเป็นไปได้ในการใช้รูปแบบของคลื่นไฟฟ้าสมอง (EEG) และเสียงพูดประกอบการคัดกรองโรคพาร์กินสัน
 
-งานนี้ได้รับการสนับสนุนจากโครงการพัฒนาอัจฉริยภาพทางวิทยาศาสตร์และเทคโนโลยีสำหรับเด็กและเยาวชน รุ่นที่ 28 ของ สวทช. [ดูประกาศผลการคัดเลือก ลำดับที่ 17](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1)
+### วิธีประเมินผล
 
-ต้นแบบนี้มีไว้เพื่อการวิจัย ยังไม่ได้ผ่านการตรวจสอบสำหรับใช้วินิจฉัยหรือยืนยันว่าใครเป็นหรือไม่เป็นโรคพาร์กินสัน
+ผู้เข้าร่วมแต่ละรายอาจมีข้อมูลคลื่นไฟฟ้าสมองหลายชุด ผมจึงจัดกลุ่มข้อมูลตามรายบุคคลก่อนแบ่งชุดฝึกและชุดทดสอบ ในการประเมินแต่ละรอบ ข้อมูลของบุคคลเดียวกันจะอยู่ในชุดใดชุดหนึ่งเท่านั้น วิธีนี้ช่วยประเมินว่าแบบจำลองทำงานได้ดีเพียงใดกับข้อมูลของบุคคลที่ไม่เคยปรากฏในชุดฝึก
+
+เพื่อนหมอเป็นต้นแบบเพื่อการวิจัย ยังไม่ผ่านการตรวจสอบความถูกต้องทางคลินิกสำหรับการวินิจฉัยหรือการยืนยันว่าไม่เป็นโรคพาร์กินสัน
+
+### การสนับสนุนการวิจัย
+
+งานวิจัยนี้ได้รับการสนับสนุนจากสำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ (สวทช.) ผ่านโครงการพัฒนาอัจฉริยภาพทางวิทยาศาสตร์และเทคโนโลยีสำหรับเด็กและเยาวชน (JSTP) รุ่นที่ 28
+
+[ประกาศรายชื่อผู้ได้รับคัดเลือก ลำดับที่ 17 (PDF)](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1)

@@ -4,15 +4,15 @@
 
 **Founder and Chief Executive Officer, [Synventra Co., Ltd.](https://synventra.com/)**
 
-[Computer Engineering and Digital Technology](https://sustainability.chula.ac.th/report/3410/) student<br>
+Undergraduate in [Computer Engineering and Digital Technology (CEDT)](https://sustainability.chula.ac.th/report/3410/)<br>
 Faculty of Engineering, Chulalongkorn University
 
-[Personal website](https://champchitsa.com/) · [Synventra](https://synventra.com/) · [LinkedIn](https://www.linkedin.com/in/champchitsa) · [ORCID](https://orcid.org/0009-0004-0389-6698) · [ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md)
+[Personal Website](https://champchitsa.com/) · [LinkedIn](https://www.linkedin.com/in/champchitsa) · [ORCID](https://orcid.org/0009-0004-0389-6698) · [Email](mailto:champ@synventra.com) · [ภาษาไทย](https://github.com/champchitsa/champchitsa/blob/main/docs/profile-th.md)
 
 <p>
 <strong>Research</strong><br>
 <a href="https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket"><img src="https://img.shields.io/badge/AI_for_Food_Waste-166534?style=flat-square" alt="AI for Food Waste"></a>
-<a href="https://synventra.com/projects/talaem-ai-assistant-for-scam-online-threat-detection"><img src="https://img.shields.io/badge/AI_Safety-B91C1C?style=flat-square" alt="AI Safety"></a>
+<a href="https://synventra.com/projects/talaem-ai-assistant-for-scam-online-threat-detection"><img src="https://img.shields.io/badge/Online_Safety-B91C1C?style=flat-square" alt="Online Safety"></a>
 <a href="https://synventra.com/projects/smarter-corn-seed-quality-with-ai"><img src="https://img.shields.io/badge/Computer_Vision-164E63?style=flat-square" alt="Computer Vision"></a>
 <a href="https://github.com/champchitsa/champchitsa/blob/main/docs/puenmor.md"><img src="https://img.shields.io/badge/Multimodal_AI-0369A1?style=flat-square" alt="Multimodal AI"></a>
 <a href="https://synventra.com/projects/smart-exploration-robot-for-disaster-response"><img src="https://img.shields.io/badge/Robotics-0F766E?style=flat-square" alt="Robotics"></a>
@@ -42,32 +42,60 @@ Faculty of Engineering, Chulalongkorn University
 
 ## Profile
 
-I build applied AI systems for problems that affect daily life, from food waste in hotel kitchens to online scams. At [Synventra](https://synventra.com/projects), I lead projects from early research and prototyping through field testing and deployment.
+I lead [applied research and engineering projects at Synventra](https://synventra.com/projects). My work combines computer vision, Thai-language processing and robotics to address problems in public safety and agriculture, from detecting online fraud to grading corn seeds.
 
-I was a computer science scholar in the [**28th Junior Science Talent Project (JSTP)**](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1) at Thailand’s National Science and Technology Development Agency (NSTDA). In 2026, I received the Ministry of Education’s [National Outstanding Children and Youth Award](https://synventra.com/team/chitsanupong-kongkraphan).
+I was a computer science scholar in the [28th Junior Science Talent Project (JSTP)](https://www.nstda.or.th/jstp/wp-content/uploads/2025/05/Announcement-jstp-28.pdf#page=1), administered by Thailand’s National Science and Technology Development Agency (NSTDA). In 2026, I received the [National Outstanding Children and Youth Award](https://synventra.com/team/chitsanupong-kongkraphan) from the Ministry of Education.
 
-## Research interests
+## Research Interests
 
-- AI for food waste measurement and resource-efficient operations
-- Thai-language AI and consumer protection
 - Computer vision and multimodal machine learning
-- Field robotics, digital twins, and public safety technology
+- Thai-language processing and online consumer protection
+- Field robotics and digital twins for public safety
+- Food waste measurement and resource planning
 
-## Selected work
+## Selected Work
 
-- [**SurfaceLens.**](https://www.springnews.co.th/digital-tech/technology/866064) Our team at Chulalongkorn University built an airside digital twin to simulate runway closures and their effects on aircraft and parking stands. I worked on the operator interface and field test plan. We placed [second among 52 teams at SKY Innovation Spark 2026](https://www.nationtv.tv/pr-news/business/pr-news/378988191).
-- [**TaLaem.**](https://synventra.com/projects/talaem-ai-assistant-for-scam-online-threat-detection) I co-developed a Thai-language assistant for LINE and the web that checks messages, screenshots, and audio clips for signs of scams. [Honorable Mention at NECTEC’s AI for Thai Service Onboarding 2026](https://synventra.com/news/talaem-selected-for-deployment-on-the-ai-for-thai-platform). [Try TaLaem](https://team03.aiforthai.in.th/) · [API guide](https://team03.aiforthai.in.th/api-guide.html)
-- [**TERMTEM @PHUKET.**](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket) I led development of a tool that helps hotel kitchens track food waste by weight and plan the next meal. Synventra was [one of four companies selected for the waste management track](https://bdi.or.th/tourism-ai-hackathon/) at BDI Hackathon 2026 in Phuket.
-- [**Nematodroid.**](https://synventra.com/projects/smart-exploration-robot-for-disaster-response) I led development of a remote-controlled search robot that can move sideways across rubble while keeping its camera pointed toward the search area. I co-invented its [mobility mechanism](https://synventra.com/news/synventra-ai-and-robotics-lab-patent-announcement), covered by [Thai Petty Patent No. 26405](https://tgcthailand.com/wp-content/uploads/2025/11/2058.pdf). The project received support from NSTDA and the National Research Council of Thailand and won gold at the Thailand New Gen Inventors Award 2025.
-- [**PuenMor.**](https://github.com/champchitsa/champchitsa/blob/main/docs/puenmor.md) I built a research prototype to study patterns in EEG and voice recordings for Parkinson’s screening, with funding from JSTP.
-- [**SEESEED.**](https://synventra.com/projects/smarter-corn-seed-quality-with-ai) I led development of a portable computer vision system for grading corn seeds. Our team placed second in the northeastern regional round of Super AI Engineer Season 5.
-- [**TERMTEM @RAMA.**](https://github.com/champchitsa/champchitsa/blob/main/docs/termtem-rama.md) I helped build a points system that rewards students and staff for refilling their water bottles on campus. Funded by the Ton Kla Ramathibodi Project, Mahidol University.
-- [**RoadSAFE.**](https://roadsafe.synventra.com/) A road maintenance demo that uses simulated cases to show how crews can review damage, prioritize repairs, and compare before-and-after photos.
-- [**งบแกะ.**](https://ngob-gae.vercel.app/) I built a search tool for Thai public budgets that links figures back to their sources across 694 files, including 85,580 PDF pages. [Source code](https://github.com/champchitsa/ngob-gae) · [Research notes](https://github.com/champchitsa/ngob-gae/blob/main/docs/research-notes.md) · [OCR checks](https://github.com/champchitsa/ngob-gae/blob/main/scripts/audit_ocr_quality.py)
-- [**Smart agriculture in Phitsanulok.**](https://synventra.com/projects/breaking-the-rice-poverty-trap) We worked with Naresuan University to combine field sensor readings and maps for smallholder rice farmers.
+### Aviation, Robotics and Road Safety
 
-## More information
+- [**SurfaceLens**](https://www.springnews.co.th/digital-tech/technology/866064) · Airside Digital Twin<br>
+  I helped design the operator interface and plan field tests for a 3D model that simulates the effects of runway closures on aircraft and parking stands. Representing Chulalongkorn University, our team [placed second among 52 teams at SKY Innovation Spark 2026](https://www.nationtv.tv/pr-news/business/pr-news/378988191).
 
-My [personal website](https://champchitsa.com/) covers my education, projects, and awards. I also spoke about starting Synventra on [The Weekend Office](https://synventra.com/news/the-weekend-office-ep-01) ([watch in Thai](https://www.youtube.com/watch?v=UiM9dkEvbts)).
+- [**Nematodroid**](https://synventra.com/projects/smart-exploration-robot-for-disaster-response) · Search and Rescue Robotics<br>
+  I led the development of a remotely operated search robot and co-invented its [omnidirectional drive](https://synventra.com/news/synventra-ai-and-robotics-lab-patent-announcement). The mechanism allows the robot to move sideways across rubble while keeping its camera on the search area. NSTDA and the National Research Council of Thailand supported the project.<br>
+  [Thai Petty Patent No. 26405](https://tgcthailand.com/wp-content/uploads/2025/11/2058.pdf) · Gold Medal, Thailand New Gen Inventors Award 2025
 
-[Contact me](mailto:champ@synventra.com)
+- [**RoadSAFE**](https://roadsafe.synventra.com/) · Road Maintenance<br>
+  RoadSAFE helps maintenance teams assess road damage, prioritize repairs and compare before-and-after photographs. The public demonstration uses simulated cases.
+
+### Applied AI and Public Data
+
+- [**TaLaem**](https://synventra.com/projects/talaem-ai-assistant-for-scam-online-threat-detection) · Online Fraud Detection<br>
+  I led the team that developed a Thai-language assistant for LINE and the web. It identifies and explains signs of fraud in messages, screenshots and audio clips. The project received an [Honorable Mention at NECTEC’s AI for Thai Service Onboarding 2026](https://synventra.com/news/talaem-selected-for-deployment-on-the-ai-for-thai-platform).<br>
+  [Web application](https://team03.aiforthai.in.th/) · [API documentation](https://team03.aiforthai.in.th/api-guide.html)
+
+- [**PuenMor**](https://github.com/champchitsa/champchitsa/blob/main/docs/puenmor.md) · Biomedical Signal Processing<br>
+  With support from JSTP, I developed a research prototype to study whether patterns in electroencephalography (EEG) and voice recordings could inform screening for Parkinson’s disease.
+
+- [**งบแกะ**](https://ngob-gae.vercel.app/) · Thai Public Budget Analysis<br>
+  I developed a search tool that lets readers trace budget figures to the original documents. The index covers 694 files, including 85,580 PDF pages.<br>
+  [Source code](https://github.com/champchitsa/ngob-gae) · [Research notes](https://github.com/champchitsa/ngob-gae/blob/main/docs/research-notes.md) · [OCR quality checks](https://github.com/champchitsa/ngob-gae/blob/main/scripts/audit_ocr_quality.py)
+
+### Food, Agriculture and Sustainability
+
+- [**TERMTEM @PHUKET**](https://synventra.com/news/synventra-at-bdi-hackathon-2026-our-kick-off-in-phuket) · Hotel Food Waste<br>
+  I led the development of a system that helps hotel kitchens use food waste measurements to plan portion quantities. The Big Data Institute selected Synventra as [one of four companies in the waste management track](https://bdi.or.th/tourism-ai-hackathon/) at BDI Hackathon 2026 in Phuket.
+
+- [**SEESEED**](https://synventra.com/projects/smarter-corn-seed-quality-with-ai) · Corn Seed Grading<br>
+  I led the team that developed a portable computer vision system for grading corn seeds. We placed second in the northeastern regional round of Super AI Engineer Season 5.
+
+- [**Precision Agriculture in Phitsanulok**](https://synventra.com/projects/breaking-the-rice-poverty-trap) · Rice Farming<br>
+  In collaboration with Naresuan University, our team combined field sensor readings with geographic data to help smallholder rice farmers monitor their fields.
+
+- [**TERMTEM @RAMA**](https://github.com/champchitsa/champchitsa/blob/main/docs/termtem-rama.md) · Campus Water Refill Program<br>
+  I co-developed a rewards system that encourages students and staff to refill reusable bottles. The Ton Kla Ramathibodi Project at Mahidol University funded this work.
+
+## Media and Contact
+
+[**The Weekend Office, Episode 1**](https://synventra.com/news/the-weekend-office-ep-01) · A conversation about founding Synventra and its first two years. [Watch in Thai](https://www.youtube.com/watch?v=UiM9dkEvbts)
+
+For research collaborations and engineering inquiries, please contact [champ@synventra.com](mailto:champ@synventra.com).
